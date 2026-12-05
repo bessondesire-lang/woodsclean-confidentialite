@@ -31,7 +31,7 @@
 <body>
 <header>
   <h1>Politique de confidentialité de WOODSCLEAN</h1>
-  <p>Dernière mise à jour : 2 décembre 2026 (version 1.4.0)</p>
+  <p>Dernière mise à jour : 5 décembre 2026 (version 1.4.2)</p>
 </header>
 <main>
   <section>
@@ -60,16 +60,16 @@
       <li>charger les calendriers, les forêts, les sentiers et les signalements autour de vous ;</li>
       <li>choisir un point de départ pour la création d'itinéraires.</li>
     </ul>
-    <p>La position est utilisée quand l'application est ouverte et, <strong>pendant une activité en cours, aussi écran verrouillé</strong> (pour enregistrer votre trace et continuer les alertes). Votre position n'est jamais envoyée à WOODSCLEAN, sauf celle d'un signalement que vous choisissez de partager (voir plus bas). Le tracé d'une activité reste sur le téléphone.</p>
-    <p>Pour obtenir les données autour de vous, l'application envoie à des services tiers une <strong>zone géographique</strong> (un rectangle de plusieurs kilomètres), sans identifiant :</p>
+    <p>La position est utilisée quand l'application est ouverte et, <strong>pendant une activité en cours, aussi écran verrouillé</strong> (pour enregistrer votre trace et continuer les alertes). Votre position exacte n'est jamais envoyée à WOODSCLEAN, sauf celle d'un signalement que vous choisissez de partager (voir plus bas). Le tracé d'une activité reste sur le téléphone.</p>
+    <p>Pour obtenir les données autour de vous, l'application envoie à des services tiers une <strong>zone géographique</strong> (un rectangle de plusieurs kilomètres), sans identifiant. Les demandes de calendriers et de données forestières passent par le <strong>serveur WOODSCLEAN</strong> (Cloudflare), qui garde une copie des réponses pour ménager les services publics. Pour l'ONF et Chasse Alsace-Moselle, la zone est centrée sur un point <strong>arrondi à environ 5 km</strong> : ni le serveur ni ces services ne voient votre position exacte.</p>
     <div class="table">
       <table>
         <thead><tr><th>Service</th><th>Ce qui est envoyé</th><th>Pourquoi</th></tr></thead>
         <tbody>
-          <tr><td>ONF (onf.fr, ArcGIS)</td><td>Zone d'environ 12 km autour de vous</td><td>Forêts domaniales et calendriers de battues</td></tr>
+          <tr><td>ONF (onf.fr, ArcGIS)</td><td>Zone d'environ 15 km autour d'un point arrondi à 5 km près</td><td>Forêts domaniales et calendriers de battues</td></tr>
           <tr><td>OpenStreetMap (Overpass)</td><td>Zone autour de vous ou du départ choisi</td><td>Sentiers balisés, chemins ruraux, sources et abris</td></tr>
           <tr><td>Cynéportail</td><td>Aucune (fichier du département)</td><td>Battues communales et privées du Bas-Rhin</td></tr>
-          <tr><td>Chasse Alsace-Moselle</td><td>Zone d'environ 20 km autour de vous</td><td>Battues des communes abonnées (Moselle, Haut-Rhin)</td></tr>
+          <tr><td>Chasse Alsace-Moselle</td><td>Zone d'environ 23 km autour d'un point arrondi à 5 km près</td><td>Battues des communes abonnées (Moselle, Haut-Rhin)</td></tr>
           <tr><td>IGN Géoplateforme</td><td>Portions de carte affichées, points de sentiers</td><td>Fond de carte, relief (dénivelé)</td></tr>
           <tr><td>IGN Géoplateforme (données forêts)</td><td>Secteurs d'environ 5 km × 4 km autour de vous, du parcours affiché ou du départ choisi</td><td>Forêts et forêts publiques, pour signaler les forêts privées</td></tr>
           <tr><td>IGN Géoplateforme (recherche de commune)</td><td>Le nom de commune que vous tapez</td><td>Choisir une ville</td></tr>
