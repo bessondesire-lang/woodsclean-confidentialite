@@ -31,11 +31,11 @@
 <body>
 <header>
   <h1>Politique de confidentialité de WOODSCLEAN</h1>
-  <p>Dernière mise à jour : 5 décembre 2026 (version 1.4.2)</p>
+  <p>Dernière mise à jour : 14 décembre 2026 (partage de position avec un proche)</p>
 </header>
 <main>
   <section>
-    <p>WOODSCLEAN aide les coureurs et randonneurs à éviter les zones de chasse en battue. L'application est conçue pour que <strong>vos données restent sur votre téléphone</strong>. La seule exception est le <strong>signalement partagé avec la communauté</strong>, que vous choisissez d'envoyer : il est anonyme et ne contient qu'un type et une position.</p>
+    <p>WOODSCLEAN aide les coureurs et randonneurs à éviter les zones de chasse en battue. L'application est conçue pour que <strong>vos données restent sur votre téléphone</strong>. Les seules exceptions sont le <strong>signalement partagé avec la communauté</strong>, que vous choisissez d'envoyer (il est anonyme et ne contient qu'un type et une position), et le <strong>partage de votre position avec un proche</strong>, que vous choisissez d'activer pendant une sortie.</p>
     <p><strong>Éditeur :</strong> BESSON, Reipertswiller (France), contact : <a href="mailto:djay_66@hotmail.com">djay_66@hotmail.com</a>.</p>
   </section>
 
@@ -45,6 +45,7 @@
       <li>Pas de compte WOODSCLEAN, pas de publicité, pas d'outil de mesure d'audience, pas de pistage.</li>
       <li>Votre position, vos sorties, vos traces GPX, vos photos et vos commentaires restent <strong>uniquement sur votre téléphone</strong>.</li>
       <li>Si vous <strong>partagez un signalement avec la communauté</strong>, son <strong>type</strong> (par exemple « arbre en travers ») et sa <strong>position</strong> sont envoyés au serveur WOODSCLEAN et montrés aux autres utilisateurs, <strong>sans votre nom ni rien qui vous identifie</strong>. Ils sont supprimés automatiquement.</li>
+      <li>Si vous <strong>partagez votre position avec un proche</strong> pendant une sortie, votre dernière position est envoyée au serveur WOODSCLEAN toutes les 30 secondes et visible par qui a le lien, puis <strong>effacée à la fin de la sortie</strong>.</li>
       <li>WOODSCLEAN ne vend, ne loue et ne transmet aucune donnée personnelle.</li>
       <li>Pour afficher les cartes et les calendriers de chasse, l'application interroge des services publics ou ouverts sur la <strong>zone</strong> où vous vous trouvez, sans y joindre d'information sur vous.</li>
     </ul>
@@ -60,7 +61,7 @@
       <li>charger les calendriers, les forêts, les sentiers et les signalements autour de vous ;</li>
       <li>choisir un point de départ pour la création d'itinéraires.</li>
     </ul>
-    <p>La position est utilisée quand l'application est ouverte et, <strong>pendant une activité en cours, aussi écran verrouillé</strong> (pour enregistrer votre trace et continuer les alertes). Votre position exacte n'est jamais envoyée à WOODSCLEAN, sauf celle d'un signalement que vous choisissez de partager (voir plus bas). Le tracé d'une activité reste sur le téléphone.</p>
+    <p>La position est utilisée quand l'application est ouverte et, <strong>pendant une activité en cours, aussi écran verrouillé</strong> (pour enregistrer votre trace et continuer les alertes). Votre position exacte n'est jamais envoyée à WOODSCLEAN, sauf celle d'un signalement que vous choisissez de partager, ou pendant un partage de position que vous avez activé (voir plus bas). Le tracé d'une activité reste sur le téléphone.</p>
     <p>Pour obtenir les données autour de vous, l'application envoie à des services tiers une <strong>zone géographique</strong> (un rectangle de plusieurs kilomètres), sans identifiant. Les demandes de calendriers et de données forestières passent par le <strong>serveur WOODSCLEAN</strong> (Cloudflare), qui garde une copie des réponses pour ménager les services publics. Pour l'ONF et Chasse Alsace-Moselle, la zone est centrée sur un point <strong>arrondi à environ 5 km</strong> : ni le serveur ni ces services ne voient votre position exacte.</p>
     <div class="table">
       <table>
@@ -98,6 +99,15 @@
     <p><strong>Durée :</strong> un signalement disparaît de la carte au bout de 2 à 90 jours sans confirmation, selon son type (2 jours pour une chasse non signalée, 30 jours pour un arbre ou un balisage, 90 jours pour un passage fermé), ou après deux « N'y est plus ». Il est <strong>supprimé définitivement du serveur au plus tard 4 mois</strong> après sa dernière confirmation, avec ses votes.</p>
     <p><strong>Retirer un signalement :</strong> touchez-le sur la carte puis « Retirer mon signalement » : il est supprimé du serveur immédiatement.</p>
 
+    <h3>Partage de position avec un proche</h3>
+    <p>Facultatif : pendant une activité, « Partager ma position » crée un lien que vous envoyez vous-même (SMS, messagerie…) à la personne de votre choix. Elle l'ouvre dans son navigateur et voit votre position sur une carte, sans installer l'application.</p>
+    <ul>
+      <li><strong>ce qui est envoyé</strong> au serveur WOODSCLEAN : votre <strong>position</strong> (à environ 1 m près) et l'heure, <strong>toutes les 30 secondes environ</strong>, tant que le partage est actif. Seule la <strong>dernière position</strong> est gardée (pas le tracé). Ni votre nom, ni votre adresse e-mail, ni aucun identifiant de votre téléphone ;</li>
+      <li><strong>qui la voit :</strong> toute personne qui a le lien. Le lien est long et impossible à deviner ; ne l'envoyez qu'aux personnes de confiance ;</li>
+      <li>la carte de la page est fournie par <strong>OpenStreetMap</strong> (openstreetmap.org) : le navigateur de votre proche lui demande la carte autour de votre position ;</li>
+      <li><strong>arrêt :</strong> « Arrêter le partage », ou « Terminer » l'activité : la position est <strong>supprimée du serveur immédiatement</strong> et le lien ne montre plus rien. Si l'application ne peut pas prévenir le serveur (téléphone éteint, hors réseau), la position est <strong>supprimée au plus tard 12 heures</strong> après le début du partage.</li>
+    </ul>
+
     <h3>Signalements Suricate</h3>
     <p>Si vous choisissez Suricate, l'application ouvre le formulaire officiel <strong>Suricate</strong> (sentinelles.sportsdenature.fr), pré-rempli avec votre signalement (type, position, commentaire) et, si vous l'avez saisie, votre adresse e-mail. <strong>Rien n'est envoyé tant que vous ne validez pas vous-même le formulaire</strong> sur le site Suricate, dont la politique de confidentialité s'applique alors. Votre adresse e-mail est mémorisée sur votre téléphone pour pré-remplir les signalements suivants.</p>
 
@@ -116,7 +126,7 @@
 
   <section>
     <h2>Conservation et suppression</h2>
-    <p>Les données enregistrées sur votre téléphone y restent tant que l'application est installée ; pour tout effacer, supprimez l'application. Les calendriers et cartes téléchargés sont renouvelés automatiquement. Les signalements partagés sont supprimés du serveur comme indiqué plus haut (au plus tard 4 mois), ou immédiatement si vous les retirez. Pour Strava : « Déconnecter » dans Paramètres, ou depuis les réglages de votre compte Strava.</p>
+    <p>Les données enregistrées sur votre téléphone y restent tant que l'application est installée ; pour tout effacer, supprimez l'application. Les calendriers et cartes téléchargés sont renouvelés automatiquement. Les signalements partagés sont supprimés du serveur comme indiqué plus haut (au plus tard 4 mois), ou immédiatement si vous les retirez. Une position partagée avec un proche est supprimée à la fin de la sortie, au plus tard 12 heures après le début du partage. Pour Strava : « Déconnecter » dans Paramètres, ou depuis les réglages de votre compte Strava.</p>
 
     <h2>Enfants</h2>
     <p>WOODSCLEAN ne s'adresse pas spécifiquement aux enfants et ne collecte aucune donnée les concernant.</p>
